@@ -1,4 +1,4 @@
-React 19 Practice
+REACT 19 PRACTICE
 
 Overview
 
@@ -16,7 +16,7 @@ Projects
 2. React Hooks
 
 - Exploring React Hooks.
-- Working with useState and useEffect.
+- Working with useState.
 - Managing component state and side effects.
 - Implementing interactive UI functionality.
 
